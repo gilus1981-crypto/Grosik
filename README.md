@@ -8,6 +8,8 @@
 * **Ticker:** GRK
 * **Consensus:** Proof-of-Work (PoW)
 * **Algorithm:** SHA-256
+* **Block Reward:** 10 GRK
+* **Maximum Supply:** 4,200,000 GRK
 * **Block Target Spacing:** `60`
 * **Subsidy Halving Interval:** `210000` blocks
 * **Default P2P Port:** `18444`
