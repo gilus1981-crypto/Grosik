@@ -1,42 +1,21 @@
-# Grosik (GRK) Core
+# Grosik (GRK) – Zdecentralizowana Kryptowaluta Proof-of-Work
 
-**Grosik (GRK)** is an open-source, decentralized peer-to-peer cryptocurrency inspired by the smallest denomination of the Polish currency (1 grosz). Built on a proven Proof-of-Work (PoW) architecture, Grosik provides fast, low-cost, and accessible digital micro-transactions without central authorities or intermediaries.
+**Grosik (GRK)** to lekka, przejrzysta kryptowaluta oparta na sprawdzonym algorytmie **SHA-256d**, stworzona z myślą o uczciwym wydobyciu oraz dostępności zarówno dla małych urządzeń domowych (NerdMiner, Bitaxe, BitDisk), jak i koparek ASIC.
 
-## Coin Specifications
+### Specyfikacja / Technical Specifications
+* **Nazwa / Name:** Grosik (`GRK`)
+* **Algorytm / Algorithm:** SHA-256d (Proof-of-Work)
+* **Maksymalna podaż / Max Supply:** 4 200 000 GRK
+* **Nagroda za blok / Block Reward:** 10 GRK
+* **Czas bloku / Block Time:** 1 minuta (60s)
+* **Halving:** co 210 000 bloków
+* **Port P2P:** `18444` (`addnode=grosik-grk.duckdns.org:18444`)
 
-* **Coin Name:** Grosik
-* **Ticker:** GRK
-* **Consensus:** Proof-of-Work (PoW)
-* **Algorithm:** SHA-256
-* **Block Reward:** 10 GRK
-* **Maximum Supply:** 4,200,000 GRK
-* **Block Target Spacing:** `60`
-* **Subsidy Halving Interval:** `210000` blocks
-* **Default P2P Port:** `18444`
-* **Default RPC Port:** `8332`
-* **License:** MIT Open Source
+### Dokumentacja / Documentation
+* 📄 **[Biała Księga – Wersja Polska (PDF)](whitepaper-pl.pdf)**
+* 📄 **[Whitepaper – English Version (PDF)](whitepaper-en.pdf)**
 
-## Official Links
-
-* **Website & Mining Pool:** https://duckdns.org
-* **Source Code:** https://github.com
-
-## Building from Source (Ubuntu / Linux)
-
-    ./autogen.sh
-    ./configure
-    make -j$(nproc)
-
-## Running a Node
-
-Create a configuration file `~/.grosik/grosik.conf` (or `~/.bitcoin/bitcoin.conf`):
-
-    server=1
-    daemon=1
-    rpcuser=your_rpc_user
-    rpcpassword=your_strong_rpc_password
-    rpcallowip=127.0.0.1
-
-## License
-
-Grosik Core is released under the terms of the MIT license. See [COPYING](COPYING) for more information.
+### Oficjalna Pula Wydobywcza / Official Mining Pool
+* **Strona, Eksplorator Bloków i Kranik (1 GRK / 24h):** `grosik-grk.duckdns.org`
+* **Promocja startowa (od 01.02.2027):** **0% prowizji** w lutym 2027, **0,5%** w marcu 2027, **1% PPLNS** od 1 kwietnia 2027.
+* **Porty Stratum (Auto-VarDiff):** `3332` (NerdMiner/ESP32), `3333` (Bitaxe/BitDisk), `3334` (ASIC).
