@@ -19,3 +19,6 @@
 * **Strona, Eksplorator Bloków i Kranik (1 GRK / 24h):** `grosik-grk.duckdns.org`
 * **Promocja startowa (od 01.02.2027):** **0% prowizji** w lutym 2027, **0,5%** w marcu 2027, **1% PPLNS** od 1 kwietnia 2027.
 * **Porty Stratum (Auto-VarDiff):** `3332` (NerdMiner/ESP32), `3333` (Bitaxe/BitDisk), `3334` (ASIC).
+
+### Kontakt / Contact
+* **E-mail:** `grosik-grk@protonmail.com`
